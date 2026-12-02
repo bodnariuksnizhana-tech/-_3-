@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+fpdf2>=2.7.6
+qrcode[pil]
+click
+typer
+FreeSimpleGUI
